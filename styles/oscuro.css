@@ -1,0 +1,449 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* ===== COLORES MODO OSCURO ===== */
+:root {
+  --rojo: #a6192e;
+  --negro: #111;
+  --fondo: #14161a;
+  --texto: #e8e8e8;
+  --texto-suave: #aaaaaa;
+  --superficie: #1f2229;
+  --borde: #2e323b;
+  --fila-hover: #3a1d24;
+}
+
+html { scroll-behavior: smooth; }
+
+[id] { scroll-margin-top: 90px; }
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.6;
+  transition: background .3s, color .3s;
+}
+
+/* ===== MENÚ SUPERIOR (flexbox) ===== */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--negro);
+  border-bottom: 4px solid var(--rojo);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1300px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-decoration: none;
+  padding: 16px 0;
+}
+
+.logo span { color: var(--rojo); }
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+}
+
+nav li a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  padding: 20px 14px;
+  font-weight: 600;
+  transition: .2s;
+}
+
+nav li a:hover {
+  background: var(--rojo);
+  color: #fff;
+}
+
+/* ===== BOTÓN MODO OSCURO / CLARO ===== */
+.boton-modo {
+  margin-left: 10px;
+  background: transparent;
+  color: #fff;
+  border: 2px solid var(--rojo);
+  border-radius: 30px;
+  padding: 8px 16px;
+  font-weight: 700;
+  font-size: .9rem;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.boton-modo:hover {
+  background: var(--rojo);
+}
+
+/* ===== PORTADA ===== */
+.portada {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 50vh;
+  padding: 40px 20px;
+  color: #fff;
+  background:
+    linear-gradient(135deg, rgba(17,17,17,.88), rgba(166,25,46,.85)),
+    url('https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_Romeo_Stelvio_QV_1X7A7064.jpg?width=1600') center/cover;
+}
+
+.portada h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  letter-spacing: 3px;
+}
+
+.portada p {
+  max-width: 650px;
+  margin-top: 14px;
+  font-size: 1.15rem;
+}
+
+.boton {
+  display: inline-block;
+  margin-top: 24px;
+  background: #fff;
+  color: var(--rojo);
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .2s;
+}
+
+.boton:hover {
+  background: var(--negro);
+  color: #fff;
+}
+
+/* ===== CONTENEDOR: BARRA LATERAL + CONTENIDO (flexbox) ===== */
+.contenedor {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  max-width: 1300px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* ===== BARRA LATERAL ===== */
+.barra-lateral {
+  flex: 0 0 230px;
+  position: sticky;
+  top: 90px;
+  background: var(--superficie);
+  padding: 22px;
+  border-radius: 12px;
+  border-top: 5px solid var(--rojo);
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  transition: background .3s;
+}
+
+.barra-lateral h3 {
+  color: var(--rojo);
+  font-size: 1.05rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.barra-lateral ul {
+  list-style: none;
+  margin-bottom: 22px;
+}
+
+.barra-lateral li a {
+  display: block;
+  color: var(--texto);
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border-left: 3px solid transparent;
+  transition: .2s;
+}
+
+.barra-lateral li a:hover {
+  background: var(--fila-hover);
+  border-left-color: var(--rojo);
+  color: var(--rojo);
+}
+
+.dato-lateral {
+  background: var(--fila-hover);
+  border-left: 4px solid var(--rojo);
+  border-radius: 8px;
+  padding: 14px;
+  font-size: .9rem;
+}
+
+main {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ===== SECCIONES ===== */
+h2.titulo {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+h2.titulo::after {
+  content: '';
+  display: block;
+  width: 70px;
+  height: 4px;
+  background: var(--rojo);
+  margin: 10px auto 0;
+}
+
+.subtitulo {
+  text-align: center;
+  margin-bottom: 36px;
+  color: var(--texto-suave);
+}
+
+.separado { margin-top: 70px; }
+
+/* ===== TARJETAS (flexbox) ===== */
+.modelos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.tarjeta {
+  flex: 1 1 300px;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  background: var(--superficie);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  transition: .25s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.25);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: #ccc;
+}
+
+.tarjeta-cuerpo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 20px;
+}
+
+.tarjeta h3 {
+  color: var(--rojo);
+  font-size: 1.5rem;
+}
+
+.anio {
+  font-size: .9rem;
+  color: var(--texto-suave);
+  margin-bottom: 10px;
+}
+
+.tarjeta p { flex: 1; }
+
+.datos {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--borde);
+  font-size: .85rem;
+}
+
+.datos div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.datos strong { color: var(--texto); }
+
+/* ===== VÍDEOS (flexbox) ===== */
+.videos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.tarjeta-video {
+  flex: 1 1 260px;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  background: var(--superficie);
+  color: var(--texto);
+  text-decoration: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,.12);
+  transition: .25s;
+}
+
+.tarjeta-video:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0,0,0,.25);
+}
+
+.miniatura {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 170px;
+  background: linear-gradient(135deg, #111, var(--rojo));
+}
+
+.reproducir {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255,255,255,.92);
+  color: var(--rojo);
+  font-size: 1.6rem;
+  padding-left: 5px;
+  transition: .2s;
+}
+
+.tarjeta-video:hover .reproducir {
+  transform: scale(1.15);
+}
+
+.video-texto { padding: 16px 20px; }
+
+.video-texto h3 { color: var(--rojo); }
+
+.video-texto p {
+  font-size: .9rem;
+  color: var(--texto-suave);
+}
+
+/* Para cuando incrustes un vídeo con iframe */
+.video-incrustado {
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  margin: 24px auto 0;
+  aspect-ratio: 16 / 9;
+}
+
+.video-incrustado iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+
+/* ===== TABLA RESUMEN ===== */
+.tabla-contenedor {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--superficie);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,.1);
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--borde);
+}
+
+th {
+  background: var(--negro);
+  color: #fff;
+}
+
+tr:hover td { background: var(--fila-hover); }
+
+/* ===== INFORMACIÓN / FOOTER ===== */
+.informacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 10px;
+}
+
+.informacion > div {
+  flex: 1 1 240px;
+  background: var(--superficie);
+  padding: 24px;
+  border-radius: 12px;
+  border-left: 5px solid var(--rojo);
+  box-shadow: 0 3px 10px rgba(0,0,0,.08);
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  background: var(--negro);
+  color: #aaa;
+  padding: 30px 20px;
+  border-top: 4px solid var(--rojo);
+  text-align: center;
+}
+
+footer strong { color: #fff; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  nav { flex-direction: column; }
+  nav ul { justify-content: center; }
+  nav li a { padding: 12px 10px; }
+
+  .contenedor { flex-direction: column; }
+  .barra-lateral {
+    position: static;
+    flex: none;
+    width: 100%;
+  }
+}

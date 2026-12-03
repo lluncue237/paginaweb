@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alfa Romeo · Modelos</title>
+  <!-- Este enlace lo cambia el JavaScript entre claro.css y oscuro.css -->
+  <link id="hojaColores" rel="stylesheet" href="../styles/claro.css">
+  <script src="../js/modo.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== MENÚ SUPERIOR ===== -->
+  <header>
+    <nav>
+      <a href="#inicio" class="logo">ALFA<span>ROMEO</span></a>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#giulia">Giulia</a></li>
+        <li><a href="#stelvio">Stelvio</a></li>
+        <li><a href="#giulietta">Giulietta</a></li>
+        <li><a href="#147">147</a></li>
+        <li><a href="#159">159</a></li>
+        <li><a href="#videos">Vídeos</a></li>
+        <li><a href="#comparativa">Comparativa</a></li>
+        <li><button id="botonModo" class="boton-modo" type="button" aria-label="Cambiar entre modo claro y oscuro">🌙 Modo oscuro</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== PORTADA ===== -->
+  <section class="portada" id="inicio">
+    <h1>PASIÓN ITALIANA</h1>
+    <p>Desde 1910, Alfa Romeo une diseño, carácter y deportividad. Descubre cinco de sus modelos más queridos.</p>
+    <a href="#giulia" class="boton">Ver modelos</a>
+  </section>
+
+  <!-- ===== BARRA LATERAL + CONTENIDO (flexbox) ===== -->
+  <div class="contenedor">
+
+    <aside class="barra-lateral">
+      <h3>Modelos</h3>
+      <ul>
+        <li><a href="#giulia">Giulia</a></li>
+        <li><a href="#stelvio">Stelvio</a></li>
+        <li><a href="#giulietta">Giulietta</a></li>
+        <li><a href="#147">147</a></li>
+        <li><a href="#159">159</a></li>
+      </ul>
+
+      <h3>Secciones</h3>
+      <ul>
+        <li><a href="#videos">Reviews en vídeo</a></li>
+        <li><a href="#comparativa">Comparativa</a></li>
+        <li><a href="#marca">Sobre la marca</a></li>
+      </ul>
+
+      <div class="dato-lateral">
+        <strong>¿Sabías que...?</strong>
+        <p>El 147 fue Coche del Año en Europa en 2001.</p>
+      </div>
+    </aside>
+
+    <main>
+      <h2 class="titulo">Nuestros modelos</h2>
+      <p class="subtitulo">Del compacto 147 al brutal Stelvio Quadrifoglio</p>
+
+      <div class="modelos">
+
+        <article class="tarjeta" id="giulia">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_952_26.06.19_JM_(1)_(cropped).jpg?width=900" alt="Alfa Romeo Giulia" onerror="this.style.display='none'">
+          <div class="tarjeta-cuerpo">
+            <h3>Giulia</h3>
+            <div class="anio">2016 – actualidad · Berlina</div>
+            <p>La berlina deportiva con tracción trasera que devolvió a Alfa Romeo a la élite. Su versión Quadrifoglio con motor V6 biturbo de unos 510 CV es pura emoción.</p>
+            <div class="datos">
+              <div><strong>Tracción</strong>Trasera / total</div>
+              <div><strong>Carrocería</strong>4 puertas</div>
+              <div><strong>Versión top</strong>Quadrifoglio</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" id="stelvio">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_Romeo_Stelvio_QV_1X7A7064.jpg?width=900" alt="Alfa Romeo Stelvio" onerror="this.style.display='none'">
+          <div class="tarjeta-cuerpo">
+            <h3>Stelvio</h3>
+            <div class="anio">2017 – actualidad · SUV</div>
+            <p>El primer SUV de la marca. Mantiene el espíritu Alfa con una dirección rapidísima. En 2017 su versión Quadrifoglio fue el SUV de producción más rápido en Nürburgring.</p>
+            <div class="datos">
+              <div><strong>Tracción</strong>Integral Q4</div>
+              <div><strong>Carrocería</strong>SUV 5 puertas</div>
+              <div><strong>Versión top</strong>Quadrifoglio</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" id="giulietta">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_Romeo_Giulietta_Genf_2019_1Y7A5678.jpg?width=900" alt="Alfa Romeo Giulietta" onerror="this.style.display='none'">
+          <div class="tarjeta-cuerpo">
+            <h3>Giulietta</h3>
+            <div class="anio">2010 – 2020 · Compacto</div>
+            <p>El sucesor del 147: compacto de cinco puertas con mucho estilo, motores MultiAir y la picante versión Quadrifoglio Verde de 235 CV.</p>
+            <div class="datos">
+              <div><strong>Tracción</strong>Delantera</div>
+              <div><strong>Carrocería</strong>5 puertas</div>
+              <div><strong>Versión top</strong>Quadrifoglio Verde</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" id="147">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_147_GTA_Brooklands_May_2010_IMG_9018.jpg?width=900" alt="Alfa Romeo 147 GTA" onerror="this.style.display='none'">
+          <div class="tarjeta-cuerpo">
+            <h3>147</h3>
+            <div class="anio">2000 – 2010 · Compacto</div>
+            <p>Coche del Año en Europa 2001. Diseño precioso, motores Twin Spark y la leyenda GTA con su V6 3.2 de 250 CV. Un clásico moderno.</p>
+            <div class="datos">
+              <div><strong>Tracción</strong>Delantera</div>
+              <div><strong>Carrocería</strong>3 y 5 puertas</div>
+              <div><strong>Versión top</strong>GTA 3.2 V6</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="tarjeta" id="159">
+          <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_159_grey.jpg?width=900" alt="Alfa Romeo 159" onerror="this.style.display='none'">
+          <div class="tarjeta-cuerpo">
+            <h3>159</h3>
+            <div class="anio">2005 – 2011 · Berlina / Sportwagon</div>
+            <p>Diseñado por Giorgetto Giugiaro, con el frontal clásico del trébol y la V invertida. Se ofreció con tracción delantera o integral Q4 y carrocería familiar.</p>
+            <div class="datos">
+              <div><strong>Tracción</strong>Delantera / Q4</div>
+              <div><strong>Carrocería</strong>Berlina / Sportwagon</div>
+              <div><strong>Diseño</strong>Giugiaro</div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ===== VÍDEOS ===== -->
+      <h2 class="titulo separado" id="videos">Reviews en vídeo</h2>
+      <p class="subtitulo">Pruebas y opiniones de cada modelo en YouTube</p>
+
+      <div class="videos">
+
+        <a class="tarjeta-video" href="https://www.youtube.com/results?search_query=alfa+romeo+giulia+prueba+review" target="_blank" rel="noopener">
+          <div class="miniatura"><span class="reproducir">▶</span></div>
+          <div class="video-texto"><h3>Alfa Romeo Giulia</h3><p>Ver reviews en YouTube</p></div>
+        </a>
+
+        <a class="tarjeta-video" href="https://www.youtube.com/results?search_query=alfa+romeo+stelvio+prueba+review" target="_blank" rel="noopener">
+          <div class="miniatura"><span class="reproducir">▶</span></div>
+          <div class="video-texto"><h3>Alfa Romeo Stelvio</h3><p>Ver reviews en YouTube</p></div>
+        </a>
+
+        <a class="tarjeta-video" href="https://www.youtube.com/results?search_query=alfa+romeo+giulietta+prueba+review" target="_blank" rel="noopener">
+          <div class="miniatura"><span class="reproducir">▶</span></div>
+          <div class="video-texto"><h3>Alfa Romeo Giulietta</h3><p>Ver reviews en YouTube</p></div>
+        </a>
+
+        <a class="tarjeta-video" href="https://www.youtube.com/results?search_query=alfa+romeo+147+prueba+review" target="_blank" rel="noopener">
+          <div class="miniatura"><span class="reproducir">▶</span></div>
+          <div class="video-texto"><h3>Alfa Romeo 147</h3><p>Ver reviews en YouTube</p></div>
+        </a>
+
+        <a class="tarjeta-video" href="https://www.youtube.com/results?search_query=alfa+romeo+159+prueba+review" target="_blank" rel="noopener">
+          <div class="miniatura"><span class="reproducir">▶</span></div>
+          <div class="video-texto"><h3>Alfa Romeo 159</h3><p>Ver reviews en YouTube</p></div>
+        </a>
+
+      </div>
+
+      <!--
+        PARA INCRUSTAR UN VÍDEO CONCRETO (cuando tengas el ID del vídeo de YouTube):
+        <div class="video-incrustado">
+          <iframe src="https://www.youtube.com/embed/ID_DEL_VIDEO" title="Review Alfa Romeo"
+                  allowfullscreen loading="lazy"></iframe>
+        </div>
+      -->
+
+      <!-- ===== COMPARATIVA ===== -->
+      <h2 class="titulo separado" id="comparativa">Comparativa rápida</h2>
+      <p class="subtitulo">Los cinco de un vistazo</p>
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr><th>Modelo</th><th>Producción</th><th>Tipo</th><th>Dato curioso</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Giulia</td><td>2016 – hoy</td><td>Berlina</td><td>Versión Quadrifoglio de ~510 CV</td></tr>
+            <tr><td>Stelvio</td><td>2017 – hoy</td><td>SUV</td><td>Primer SUV de Alfa Romeo</td></tr>
+            <tr><td>Giulietta</td><td>2010 – 2020</td><td>Compacto</td><td>Sustituyó al 147</td></tr>
+            <tr><td>147</td><td>2000 – 2010</td><td>Compacto</td><td>Coche del Año en Europa 2001</td></tr>
+            <tr><td>159</td><td>2005 – 2011</td><td>Berlina / Familiar</td><td>Diseño de Giugiaro</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- ===== SOBRE LA MARCA ===== -->
+      <h2 class="titulo separado" id="marca">Sobre la marca</h2>
+      <p class="subtitulo">Más de un siglo de historia</p>
+      <div class="informacion">
+        <div><h3>Historia</h3><p>Fundada en Milán en 1910, Alfa Romeo ha ganado carreras desde los primeros Mundiales de Fórmula 1 hasta las Mille Miglia.</p></div>
+        <div><h3>El emblema</h3><p>Combina la cruz roja de Milán y la famosa serpiente "biscione" de los Visconti. El trébol de cuatro hojas marca las versiones más deportivas.</p></div>
+        <div><h3>Carácter</h3><p>Dirección directa, sonido inconfundible y diseño italiano: conducir un Alfa es algo especial.</p></div>
+      </div>
+    </main>
+
+  </div>
+
+  <footer>
+    <strong>ALFA ROMEO · Web de ejercicio</strong>
+    <span>Fotos de Wikimedia Commons (licencias Creative Commons).</span>
+  </footer>
+
+</body>
+</html>
