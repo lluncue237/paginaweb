@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Alfa Romeo · Modelos</title>
+    <link>https://tudominio.com/pagina-web/html/index.html</link>
+    <description>Giulia, Stelvio, Giulietta, 147 y 159: fichas, datos y reviews en vídeo de cinco modelos de Alfa Romeo.</description>
+    <language>es-es</language>
+    <lastBuildDate>Fri, 04 Dec 2026 13:45:00 +0100</lastBuildDate>
+    <atom:link href="https://tudominio.com/pagina-web/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Alfa Romeo Giulia (2016 – actualidad)</title>
+      <link>https://tudominio.com/pagina-web/html/index.html#giulia</link>
+      <guid isPermaLink="true">https://tudominio.com/pagina-web/html/index.html#giulia</guid>
+      <pubDate>Fri, 04 Dec 2026 13:45:00 +0100</pubDate>
+      <category>Berlina</category>
+      <description>La berlina deportiva con tracción trasera que devolvió a Alfa Romeo a la élite. Su versión Quadrifoglio con motor V6 biturbo de unos 510 CV es pura emoción.</description>
+    </item>
+
+    <item>
+      <title>Alfa Romeo Stelvio (2017 – actualidad)</title>
+      <link>https://tudominio.com/pagina-web/html/index.html#stelvio</link>
+      <guid isPermaLink="true">https://tudominio.com/pagina-web/html/index.html#stelvio</guid>
+      <pubDate>Thu, 03 Dec 2026 13:45:00 +0100</pubDate>
+      <category>SUV</category>
+      <description>El primer SUV de la marca. Mantiene el espíritu Alfa con una dirección rapidísima. En 2017 su versión Quadrifoglio fue el SUV de producción más rápido en Nürburgring.</description>
+    </item>
+
+    <item>
+      <title>Alfa Romeo Giulietta (2010 – 2020)</title>
+      <link>https://tudominio.com/pagina-web/html/index.html#giulietta</link>
+      <guid isPermaLink="true">https://tudominio.com/pagina-web/html/index.html#giulietta</guid>
+      <pubDate>Wed, 02 Dec 2026 13:45:00 +0100</pubDate>
+      <category>Compacto</category>
+      <description>El sucesor del 147: compacto de cinco puertas con mucho estilo, motores MultiAir y la picante versión Quadrifoglio Verde de 235 CV.</description>
+    </item>
+
+    <item>
+      <title>Alfa Romeo 147 (2000 – 2010)</title>
+      <link>https://tudominio.com/pagina-web/html/index.html#147</link>
+      <guid isPermaLink="true">https://tudominio.com/pagina-web/html/index.html#147</guid>
+      <pubDate>Tue, 01 Dec 2026 13:45:00 +0100</pubDate>
+      <category>Compacto</category>
+      <description>Coche del Año en Europa 2001. Diseño precioso, motores Twin Spark y la leyenda GTA con su V6 3.2 de 250 CV. Un clásico moderno.</description>
+    </item>
+
+    <item>
+      <title>Alfa Romeo 159 (2005 – 2011)</title>
+      <link>https://tudominio.com/pagina-web/html/index.html#159</link>
+      <guid isPermaLink="true">https://tudominio.com/pagina-web/html/index.html#159</guid>
+      <pubDate>Mon, 30 Nov 2026 13:45:00 +0100</pubDate>
+      <category>Berlina</category>
+      <description>Diseñado por Giorgetto Giugiaro, con el frontal clásico del trébol y la V invertida. Se ofreció con tracción delantera o integral Q4 y carrocería familiar.</description>
+    </item>
+  </channel>
+</rss>
