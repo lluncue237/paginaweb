@@ -3,13 +3,13 @@ const boton = document.getElementById('botonModo');
 const hoja = document.getElementById('hojaColores');
 
 function ponerClaro() {
-  hoja.href = '../styles/claro.css';
+  hoja.href = './styles/claro.css';
   boton.textContent = '🌙 Modo oscuro';
   localStorage.setItem('modo', 'claro');
 }
 
 function ponerOscuro() {
-  hoja.href = '../styles/oscuro.css';
+  hoja.href = './styles/oscuro.css';
   boton.textContent = '☀️ Modo claro';
   localStorage.setItem('modo', 'oscuro');
 }
